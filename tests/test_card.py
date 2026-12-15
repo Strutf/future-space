@@ -46,3 +46,9 @@ def test_license_file_repeats_the_license_section(store):
     assert lic.startswith("# Future Space · licenças do dataset")
     assert "cada tabela segue a licença das suas fontes" in lic
     assert "| `omni-hourly` |" in lic
+
+
+def test_project_tables_use_a_data_license_not_the_code_license():
+    for ds in catalog.DATASETS:
+        if ds.provider == "Future Space":
+            assert ds.license.startswith("CC BY 4.0"), ds.id

@@ -44,8 +44,9 @@ SOURCES = {
         "data by Open-Meteo.com\"; a API gratuita é só para uso não comercial."
     ),
     "Future Space": (
-        "Calculado por este projeto, sob a licença indicada na tabela. Cite o projeto pelo DOI "
-        f"[{DOI}](https://doi.org/{DOI}) e as fontes dos dados de entrada."
+        "Calculado por este projeto, sob a licença [CC BY 4.0](https://creativecommons.org/licenses/"
+        f"by/4.0/): uso livre, inclusive comercial, com citação ao projeto pelo DOI [{DOI}]"
+        f"(https://doi.org/{DOI}). Cite também as fontes dos dados de entrada."
     ),
 }
 

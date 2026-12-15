@@ -693,5 +693,8 @@ Methods referenced:
 
 ## License
 
-The code is released under the MIT License. Each dataset retains the license of its original
-source, given in the catalog (`/v1/datasets/{id}`).
+The code is released under the MIT License. The data computed by the project (`predictions`,
+`verification` and `aurora-visibility`) is released under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cited by DOI. Each collected dataset
+retains the license of its original source, given in the catalog (`/v1/datasets/{id}`) and on
+the [dataset page](https://huggingface.co/datasets/Strutf/future-space).

@@ -548,8 +548,11 @@ Ao usar os dados, cite também as fontes originais:
 
 ## Licença
 
-O código é distribuído sob a licença [MIT](LICENSE). Os dados mantêm a licença de cada fonte,
-indicada no catálogo da API (`/v1/datasets/{id}`):
+O código é distribuído sob a licença [MIT](LICENSE). Os dados calculados pelo projeto
+(`predictions`, `verification` e `aurora-visibility`) ficam sob a licença
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), com citação pelo DOI. Os dados
+coletados mantêm a licença de cada fonte, indicada no catálogo da API (`/v1/datasets/{id}`) e
+na [página do dataset](https://huggingface.co/datasets/Strutf/future-space):
 
 | Fonte | Licença ou termos |
 |---|---|
