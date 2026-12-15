@@ -16,6 +16,7 @@ from datetime import UTC, datetime
 
 import pandas as pd
 
+from futurespace import card
 from futurespace.catalog import Dataset
 from futurespace.partitions import (
     CATALOG_KEY,
@@ -147,3 +148,10 @@ def write_catalog(storage: Storage, datasets: list[Dataset], now: datetime | Non
         entries.append(entry)
     payload = {"updated_at": format_time(now or datetime.now(UTC)), "datasets": entries}
     storage.write(CATALOG_KEY, _json_bytes(payload))
+    # Página do dataset no Hugging Face e licenças: regravadas só quando o texto muda.
+    text = card.render(datasets, {e["id"]: e["coverage"]["start"] for e in entries}).encode()
+    if storage.read(card.KEY) != text:
+        storage.write(card.KEY, text)
+    lic = card.render_license(datasets).encode()
+    if storage.read(card.LICENSE_KEY) != lic:
+        storage.write(card.LICENSE_KEY, lic)
